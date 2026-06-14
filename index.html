@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltline — gear that earns its desk space</title>
+<meta name="description" content="A small catalog of carefully chosen electronics: audio, keyboards, and desk gear.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@400;500&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-headphones" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M28 66V58a32 32 0 0 1 64 0v8"/><rect x="18" y="64" width="18" height="32" rx="7"/><rect x="84" y="64" width="18" height="32" rx="7"/></g></symbol>
+  <symbol id="i-keyboard" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="16" y="40" width="88" height="42" rx="8"/><path d="M30 54h3M44 54h3M58 54h3M72 54h3M86 54h3M30 66h3M44 66h3M86 66h3"/><path d="M42 70h36"/></g></symbol>
+  <symbol id="i-speaker" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="34" y="18" width="52" height="84" rx="11"/><circle cx="60" cy="42" r="8"/><circle cx="60" cy="74" r="15"/></g></symbol>
+  <symbol id="i-watch" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="40" y="38" width="40" height="44" rx="11"/><path d="M49 38l3-16h16l3 16M49 82l3 16h16l3-16"/><path d="M60 54v9l7 4"/></g></symbol>
+  <symbol id="i-lamp" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M36 98h26M49 98V60M49 60 72 42"/><path d="M62 30l22 14-9 13-22-14z"/></g></symbol>
+  <symbol id="i-powerbank" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="36" y="22" width="48" height="76" rx="11"/><path d="M64 40 53 64h11l-9 18 21-26H62z"/></g></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2 3h3l2.4 12.3a2 2 0 0 0 2 1.7h7.8a2 2 0 0 0 2-1.6L22 7H6"/></g></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13 2 4 14h6l-1 8 9-12h-6z"/></symbol>
+</defs></svg>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Voltline home"><svg class="mark" aria-hidden="true"><use href="#i-bolt"/></svg>Voltline</a>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html" aria-current="page">Catalog</a>
+      <a href="#support">Support</a>
+    </nav>
+    <span class="head-spacer"></span>
+    <button class="cart-btn" type="button" aria-label="Open cart">
+      <svg aria-hidden="true"><use href="#i-cart"/></svg>
+      Cart <span class="cart-count" data-cart-count>0</span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">Audio · input · desk</p>
+    <h1>Tools for people who care <span class="accent">how things work.</span></h1>
+    <p>A short, opinionated catalog. Every item here earned its place on the desk — no filler, no spec-sheet padding.</p>
+  </section>
+
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">In stock</p>
+      <h2>The catalog</h2>
+    </div>
+  </div>
+
+  <section class="grid" aria-label="Products">
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-headphones"/></svg></div>
+      <div class="body">
+        <span class="tag">Audio</span>
+        <h3><a href="product.html">Aura over-ear headphones</a></h3>
+        <p class="desc">Closed-back, 40-hour battery, low-latency mode for calls.</p>
+        <div class="row">
+          <span class="price">$249</span>
+          <button class="btn small" type="button" data-add="Aura headphones"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-keyboard"/></svg></div>
+      <div class="body">
+        <span class="tag">Input</span>
+        <h3><a href="product.html">Mecha 75 keyboard</a></h3>
+        <p class="desc">Hot-swap switches, gasket mount, USB-C and 2.4 GHz.</p>
+        <div class="row">
+          <span class="price">$159</span>
+          <button class="btn small" type="button" data-add="Mecha 75 keyboard"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-speaker"/></svg></div>
+      <div class="body">
+        <span class="tag">Audio</span>
+        <h3><a href="product.html">Pulse desk speaker</a></h3>
+        <p class="desc">Single-driver near-field monitor for a focused desk setup.</p>
+        <div class="row">
+          <span class="price">$129</span>
+          <button class="btn small" type="button" data-add="Pulse speaker"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-watch"/></svg></div>
+      <div class="body">
+        <span class="tag">Wearable</span>
+        <h3><a href="product.html">Field smartwatch</a></h3>
+        <p class="desc">Always-on display, 7-day battery, no subscription required.</p>
+        <div class="row">
+          <span class="price">$199</span>
+          <button class="btn small" type="button" data-add="Field smartwatch"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-lamp"/></svg></div>
+      <div class="body">
+        <span class="tag">Desk</span>
+        <h3><a href="product.html">Lumen desk lamp</a></h3>
+        <p class="desc">Flicker-free, adjustable warmth from 2700K to 5000K.</p>
+        <div class="row">
+          <span class="price">$89</span>
+          <button class="btn small" type="button" data-add="Lumen desk lamp"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media"><svg aria-hidden="true"><use href="#i-powerbank"/></svg></div>
+      <div class="body">
+        <span class="tag">Power</span>
+        <h3><a href="product.html">Volt power bank</a></h3>
+        <p class="desc">20,000 mAh, 65W output, charges a laptop and a phone.</p>
+        <div class="row">
+          <span class="price">$59</span>
+          <button class="btn small" type="button" data-add="Volt power bank"><span data-label>Add</span></button>
+        </div>
+      </div>
+    </article>
+
+  </section>
+</main>
+
+<footer class="site-foot" id="support">
+  <div class="wrap">
+    <span>Voltline — a demo store. Prices and stock are illustrative.</span>
+    <span>Free returns within 30 days · support@voltline.example</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
